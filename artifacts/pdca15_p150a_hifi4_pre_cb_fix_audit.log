@@ -1,0 +1,2 @@
+[BATCH-EVAL] mode=p150 workers=1 tasks=20 mc_seeds=32 max_new_tokens=8192 decoders=13
+  [ 1/20 tahoe_panobinostat   GPU-1] prefill=2361 tok/s dec=45.5 tok/s | greedy_CVaR96=0.1447 kurt=80.3 | MC32_CVaR96=0.1364 (seed_std=0.0030, greedy_vs_mc r=0.8144 D_KS=0.0260)
