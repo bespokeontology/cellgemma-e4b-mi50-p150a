@@ -1,0 +1,12 @@
+{
+  "schema": "cellgemma_tpu_hf_shm_pull_v1",
+  "repo_id": "google/cellgemma-e4b",
+  "shm_dir": "/dev/shm/cellgemma_e4b",
+  "files_pulled": 48,
+  "total_bytes": 15605593205,
+  "total_gib": 14.5338,
+  "elapsed_s": 58.069,
+  "throughput_mib_s": 256.29,
+  "failed_http_ranges": 0,
+  "hf_cache_dir_created": false
+}
