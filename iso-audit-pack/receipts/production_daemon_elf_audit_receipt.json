@@ -1,0 +1,56 @@
+{
+  "schema": "bespoke-ontology.iso-technical-evidence.v1",
+  "controls_verified": [
+    "ISO/IEC 27001:2022 A.8.12",
+    "ISO/IEC 27001:2022 A.8.24",
+    "ISO/IEC 27001:2022 A.8.28",
+    "ISO/IEC 42001:2023 A.4.4",
+    "ISO/IEC 42001:2023 A.7.5",
+    "IEC 62304 Clause 5.1.7 Minimal-SOUP",
+    "NIST FIPS 205 Hash-Tree Manifest Integrity"
+  ],
+  "nist_fips_180_4_kat_pass": true,
+  "stateless_hash_tree_slhdsa_kat_pass": true,
+  "slhdsa_merkle_root": "14b404cac2ada4fbfd4992374bb002a16f0422edba8c4ea463f7ea0298d2bbf5",
+  "negative_contraband_elf_test_pass": true,
+  "openssh_pqc_99_pq_only": {
+    "file_found": true,
+    "kex_sntrup761_mlkem768_exact": true,
+    "ciphers_chacha20_aes256gcm_exact": true,
+    "macs_hmac_sha512_etm_exact": true,
+    "hostkeys_ed25519_exact": true,
+    "warn_weak_crypto_yes": true,
+    "overall_pass": true
+  },
+  "audited_elf64_binaries": [
+    {
+      "name": "cellgemma_fe",
+      "arch": "x86_64",
+      "bytes": 596544,
+      "sha256": "9f535e051bcd231bbd2a3372d2f3984ced8c14be9d6c34c3cfb69d55e8d6de2d",
+      "sha512": "582c92f05ba3d4ae2cbd6e848fde6334aa2def94b991754cf427db9237d0a4b696924f5b2a4a23d6ad03ab3f01d3b96633b219dedb265095b9fe68929dad2071",
+      "dt_needed_count": 7,
+      "dt_needed": ["libamdhip64.so.5", "librocblas.so.3", "libstdc++.so.6", "libm.so.6", "libgomp.so.1", "libgcc_s.so.1", "libc.so.6"],
+      "undefined_dynsym_count": 154,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "zero_egress_pass": true
+    },
+    {
+      "name": "p150_cellgemma_worker",
+      "arch": "x86_64",
+      "bytes": 503576,
+      "sha256": "c98ddc2e5ea69dce4bb5dfd6258915490b9f3f0fa5241d87185f712f02fb55cb",
+      "sha512": "bd99e02c36822912721b04075285de0170d1db0e667701769019bd90bf0b732c5a210c985152103e48908c935011055c5c22594bf43adf43e13c82824207a8fa",
+      "dt_needed_count": 10,
+      "dt_needed": ["_ttnncpp.so", "libtt_metal.so", "libtt_stl.so", "libhwloc.so.15", "libz.so.1", "libgomp.so.1", "libstdc++.so.6", "libm.so.6", "libgcc_s.so.1", "libc.so.6"],
+      "undefined_dynsym_count": 178,
+      "forbidden_libs_count": 0,
+      "unmapped_soup_libs_count": 0,
+      "forbidden_symbols_count": 0,
+      "zero_egress_pass": true
+    }
+  ],
+  "overall_status": "PASS"
+}

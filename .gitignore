@@ -1,0 +1,14 @@
+build/
+bin/
+upstream/
+weights/
+generated/
+logs/
+*.hlut4
+*.safetensors
+.env
+.env.*
+*.key
+*.pem
+.hf_tok*
+*.part*
