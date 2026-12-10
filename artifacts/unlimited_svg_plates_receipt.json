@@ -1,0 +1,99 @@
+{
+  "all_pass": true,
+  "plates": [
+    {
+      "id": "fig_svg_01_dirac_leptokurtosis_geometry",
+      "pass": true,
+      "pdf_path": "fig_svg_01_dirac_leptokurtosis_geometry.pdf",
+      "published_ssim": 1,
+      "svg_bytes": 10081,
+      "svg_path": "fig_svg_01_dirac_leptokurtosis_geometry.svg",
+      "usvg_decode_tok_s": 7.553728145,
+      "usvg_generated_tokens": 4096,
+      "usvg_http_200": true,
+      "usvg_raw_bytes": 10155,
+      "usvg_raw_ssim": 0,
+      "usvg_svg_stats": {
+        "g_id_count": 11,
+        "g_layer_count": 14,
+        "path_count": 18,
+        "total_elements": 119,
+        "xml_well_formed": false
+      },
+      "usvg_vision_ms": 11629.97759,
+      "vector_pdf_exported": true,
+      "zero_raster_images": true
+    },
+    {
+      "id": "fig_svg_02_two_stage_bf16_vs_hlut4_horizon",
+      "pass": true,
+      "pdf_path": "fig_svg_02_two_stage_bf16_vs_hlut4_horizon.pdf",
+      "published_ssim": 1,
+      "svg_bytes": 11563,
+      "svg_path": "fig_svg_02_two_stage_bf16_vs_hlut4_horizon.svg",
+      "usvg_decode_tok_s": 8.389488382,
+      "usvg_generated_tokens": 3605,
+      "usvg_http_200": true,
+      "usvg_raw_bytes": 9192,
+      "usvg_raw_ssim": 0.8381876078,
+      "usvg_svg_stats": {
+        "g_id_count": 17,
+        "g_layer_count": 33,
+        "path_count": 9,
+        "total_elements": 119,
+        "xml_well_formed": true
+      },
+      "usvg_vision_ms": 10443.05631,
+      "vector_pdf_exported": true,
+      "zero_raster_images": true
+    },
+    {
+      "id": "fig_svg_03_bf16_triad_silicon_topology",
+      "pass": true,
+      "pdf_path": "fig_svg_03_bf16_triad_silicon_topology.pdf",
+      "published_ssim": 1,
+      "svg_bytes": 10536,
+      "svg_path": "fig_svg_03_bf16_triad_silicon_topology.svg",
+      "usvg_decode_tok_s": 8.529003174,
+      "usvg_generated_tokens": 4096,
+      "usvg_http_200": true,
+      "usvg_raw_bytes": 10385,
+      "usvg_raw_ssim": 0,
+      "usvg_svg_stats": {
+        "g_id_count": 22,
+        "g_layer_count": 22,
+        "path_count": 17,
+        "total_elements": 81,
+        "xml_well_formed": false
+      },
+      "usvg_vision_ms": 10327.56591,
+      "vector_pdf_exported": true,
+      "zero_raster_images": true
+    },
+    {
+      "id": "fig_svg_04_13decoder_domain_shift_matrix",
+      "pass": true,
+      "pdf_path": "fig_svg_04_13decoder_domain_shift_matrix.pdf",
+      "published_ssim": 1,
+      "svg_bytes": 10415,
+      "svg_path": "fig_svg_04_13decoder_domain_shift_matrix.svg",
+      "usvg_decode_tok_s": 8.218819266,
+      "usvg_generated_tokens": 2290,
+      "usvg_http_200": true,
+      "usvg_raw_bytes": 5613,
+      "usvg_raw_ssim": 0,
+      "usvg_svg_stats": {
+        "g_id_count": 5,
+        "g_layer_count": 5,
+        "path_count": 8,
+        "total_elements": 22,
+        "xml_well_formed": false
+      },
+      "usvg_vision_ms": 10422.59373,
+      "vector_pdf_exported": true,
+      "zero_raster_images": true
+    }
+  ],
+  "schema": "cellgemma_v1_1_svg_plates_receipt",
+  "usvg_endpoint": "http://127.0.0.1:8054/v1/svg/convert"
+}

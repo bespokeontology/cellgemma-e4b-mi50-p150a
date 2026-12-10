@@ -1,0 +1,8 @@
+{
+  "repo_id": "google/cellgemma-e4b",
+  "bytes_streamed_to_shm": 105830274,
+  "elapsed_s": 3.012,
+  "throughput_mib_s": 33.51,
+  "failed_http_ranges": 0,
+  "hf_cache_dir_created": false
+}
