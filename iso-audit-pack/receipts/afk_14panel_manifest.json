@@ -1,0 +1,9 @@
+{
+  "schema": "bespoke.stage10c.afk_14panel_manifest.v1_0_6",
+  "license_attribution": "EMBL-EBI AlphaFold Kinome (CC BY-NC 4.0)",
+  "total_rows_scanned": 72912,
+  "kept_ser_thr_rows": 72912,
+  "flagged_out_of_scope_tyrosine_rows": 0,
+  "abstained_very_low_rows": 9300,
+  "output_sha256": "d67b5e6317d7e47b37254cb24312c670d3a45ae2de9d646065b2c098b1f1390e"
+}
