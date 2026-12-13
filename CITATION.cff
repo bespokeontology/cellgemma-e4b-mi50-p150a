@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "CellGemma-E4B Bare-Metal C++17 MI50 + 2x Blackhole P150A L1 SRAM & WHT128-HLUT4 Engine"
+message: "If you use this software or the calibrated WHT128-HLUT4 checkpoint, please cite it as below."
+type: software
+license: Apache-2.0
+version: "1.1.0-bf16-triad"
+date-released: "2026-12-02"
+repository-code: "https://github.com/bespokeontology/cellgemma-e4b-mi50-p150a"
+url: "https://huggingface.co/kapitoshkina-ai/CellGemma-E4B-WHT128-HLUT4"
+authors:
+  - name: "bespoke ontology"
+  - name: "Baidu ERNIE 5.5 Flash Preview"
+  - name: "Google Gemini"
+keywords:
+  - cellgemma
+  - gemma4
+  - single-cell-transcriptomics
+  - perturbation-prediction
+  - gfx906
+  - blackhole-p150a
+  - tt-metalium
+  - wht128-hlut4
+  - cpp17
